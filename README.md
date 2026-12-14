@@ -1,15 +1,46 @@
+# Birhat Taş
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/birhat-ta%C5%9F-340016254/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:birhat.mff@gmail.com) 
+**Computer Engineer · Full-Stack Software Engineer & Systems Architect**  
+Designing concurrency-safe backends, production web platforms, and self-hosted Linux infrastructure.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=birhatmf&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=birhatmf&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=birhatmf&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-www.birhatmf.site-1C1917?style=flat-square&logo=vercel&logoColor=white)](https://www.birhatmf.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-birhattas21-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/birhattas21)
+[![Email](https://img.shields.io/badge/Email-birhat.mff%40gmail.com-A36100?style=flat-square&logo=gmail&logoColor=white)](mailto:birhat.mff@gmail.com)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=birhatmf&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About
+
+Computer Engineering graduate (**Manisa Celal Bayar University**) specializing in **system architecture**, **database concurrency invariants**, **application security**, and **self-managed Linux infrastructure**.
+
+I architect and ship end-to-end production software—from PostgreSQL locking engines, gRPC microservices, and multi-tenant RLS isolation to self-hosted mail servers (SPF/DKIM/DMARC) and offline KVKK document tooling—backed by **4+ years of IT operations and team leadership**.
+
+---
+
+### Selected Production Systems & Engineering Projects
+
+| System | Architecture & Highlights | Stack |
+| --- | --- | --- |
+| **[VillaRentArea](https://villarentarea.com)** *(Live)* | Concurrency-safe booking engine using PostgreSQL `SELECT FOR UPDATE` & GiST temporal exclusion constraints; bi-directional RFC 5545 OTA iCal sync (AES-256 + anti-SSRF); white-box security audit (**0 Critical / 0 High**) | `Next.js 15` `NestJS 11` `PostgreSQL 16` `Prisma` |
+| **[Pink Home (Zojo-Home)](https://www.pinkhometr.com.tr)** *(Live)* | Custom furniture e-commerce & workshop-tracking platform; 20+ model PostgreSQL schema, immutable order snapshots, NkolayPos 3D Secure, TOTP 2FA, CSP nonce, `sharp` WebP/AVIF & built-in CMS | `Next.js 16` `React 19` `Prisma 7` `PostgreSQL 16` |
+| **[Dükkân Berber](https://sedatakgul.online)** *(Live)* | Deterministic slot computation engine with transaction-level conflict checks, Meta WhatsApp Cloud API OTP/reminders, Telegram owner bot & click-to-edit inline CMS | `Next.js 15` `Prisma` `SQLite` `NextAuth v5` |
+| **[Karaaslan Hukuk](https://karaaslanhukuk.av.tr)** *(Live)* | Hardened Express/SQLite backend (Helmet, rate-limiting, bcryptjs, parameterized SQL) with modular drag-and-drop CMS & route-based code splitting | `React 19` `Express.js` `SQLite` |
+| **Servio** | Multi-tenant microservices monorepo: Fastify API Gateway + 5 domain services over Buf-checked gRPC/Protobuf contracts, Redis & OpenTelemetry OTLP tracing | `NestJS 11` `Fastify` `gRPC` `Protobuf` `Redis` |
+| **[Mask Data](https://github.com/birhatmf/mask-m-data)** | Local-first, zero-cloud KVKK medical PII redaction suite (Desktop, Web & CLI): coordinate-accurate PDF redaction, Tesseract OCR, ZXing QR/barcode removal & SHA-256 audit reports | `Python` `FastAPI` `PyMuPDF` `Tesseract` |
+
+---
+
+### Technical Stack
+
+- **Languages:** TypeScript, JavaScript (ES2024), Python, SQL, C#
+- **Web & Mobile:** Next.js (App Router, Server Actions), React 19, React Native, Expo, Tailwind CSS, Zustand, TanStack Query
+- **Backend & Distributed Systems:** NestJS, Fastify, Express.js, FastAPI, REST APIs, gRPC / Protocol Buffers (Buf), Zod
+- **Databases & Concurrency:** PostgreSQL (GiST Exclusion Constraints, Row-Level Locks, Row Level Security), Prisma ORM, Supabase, Redis, SQLite, MySQL
+- **Infrastructure & DevOps:** Linux VPS, Nginx (Reverse Proxy, SSL/TLS), PM2, Docker, GitHub Actions, OpenTelemetry, Self-Hosted Mail Server (SPF, DKIM, DMARC)
+- **Security & Integrations:** TOTP 2FA, NextAuth v5, JWT, RBAC, OWASP Hardening, AES-256, CSP Nonce, NkolayPos 3D Secure, Meta WhatsApp Cloud API, Telegram Bot API
+
+---
+
+<p align="center">
+  <sub>4+ years in IT infrastructure &amp; operations leadership · BSc Computer Engineering · Based in Turkey</sub>
+</p>
